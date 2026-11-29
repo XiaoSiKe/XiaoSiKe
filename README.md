@@ -25,12 +25,12 @@
 
 ### Repositories
 
-<a href="https://github.com/XiaoSiKe/cet-sprint-coach">
+<a href="https://github.com/XiaoSiKe/qingan-initiative-civil-service-examination-sprint-coach">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/repositories/1-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="./assets/repositories/1-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories/1-dark.svg">
-    <img src="./assets/repositories/1-light.svg" width="100%" alt="cet-sprint-coach · Public — 青岸计划·四六级英语考试冲刺教练 | Evidence-driven CET-4/CET-6 Codex Skill — Python · 3 stars · 0 forks · 0 open issues and pull requests">
+    <img src="./assets/repositories/1-light.svg" width="100%" alt="qingan-initiative-civil-service-examination-sprint-coach · Public — 青岸计划·考公冲刺教练（Qing&#39;an Initiative · Civil Service Examination Sprint Coach）— 大学生考公冲刺训练与效率管理 — Python · 6 stars · 0 forks · 1 open issues and pull requests">
   </picture>
 </a>
 <a href="https://github.com/XiaoSiKe/emerald-shore-postgraduate-exam-coach">
@@ -38,15 +38,15 @@
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/repositories/2-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="./assets/repositories/2-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories/2-dark.svg">
-    <img src="./assets/repositories/2-light.svg" width="100%" alt="emerald-shore-postgraduate-exam-coach · Public — 青岸计划·考研冲刺教练：融合哲学策略、证据训练、效率评估、通俗讲解与情绪支持的通用 Agent Skill — Python · 2 stars · 0 forks · 0 open issues and pull requests">
+    <img src="./assets/repositories/2-light.svg" width="100%" alt="emerald-shore-postgraduate-exam-coach · Public — 青岸计划·考研冲刺教练：融合哲学策略、证据训练、效率评估、通俗讲解与情绪支持的通用 Agent Skill — Python · 3 stars · 0 forks · 0 open issues and pull requests">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/qingan-initiative-civil-service-examination-sprint-coach">
+<a href="https://github.com/XiaoSiKe/cet-sprint-coach">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/repositories/3-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="./assets/repositories/3-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories/3-dark.svg">
-    <img src="./assets/repositories/3-light.svg" width="100%" alt="qingan-initiative-civil-service-examination-sprint-coach · Public — 青岸计划·考公冲刺教练（Qing&#39;an Initiative · Civil Service Examination Sprint Coach）— 大学生考公冲刺训练与效率管理 — Python · 5 stars · 0 forks · 1 open issues and pull requests">
+    <img src="./assets/repositories/3-light.svg" width="100%" alt="cet-sprint-coach · Public — 青岸计划·四六级英语考试冲刺教练 | Evidence-driven CET-4/CET-6 Codex Skill — Python · 4 stars · 0 forks · 0 open issues and pull requests">
   </picture>
 </a>
 <a href="https://github.com/XiaoSiKe/01-rd-layout">
