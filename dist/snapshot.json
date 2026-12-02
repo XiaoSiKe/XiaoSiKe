@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-01T17:28:24.241Z",
+  "generatedAt": "2026-12-02T22:47:37.921Z",
   "stats": {
     "name": "01-Yang",
     "username": "XiaoSiKe",
     "avatarUrl": "https://avatars.githubusercontent.com/u/293472279?v=4",
     "bio": "AI 独立开发｜零一玩家 社长",
-    "totalPRs": 240,
-    "totalCommits": 787,
+    "totalPRs": 244,
+    "totalCommits": 792,
     "totalIssues": 2,
     "totalStars": 38,
     "contributedTo": 0,
     "rank": {
       "level": "B+",
-      "percentile": 44.34442784441847,
+      "percentile": 44.27013346132149,
       "score": 55.7
     }
   },
   "repositories": [
     {
-      "name": "01-huoye",
-      "url": "https://github.com/XiaoSiKe/01-huoye",
-      "description": "零一活页 · 每一页，都有改写的余地。PDF 编辑、批注、页面整理与中英文 OCR / Word 转换。零一玩家出品。",
+      "name": "01-print",
+      "url": "https://github.com/XiaoSiKe/01-print",
+      "description": "01-print · 零一活页。PDF 编辑、批注、页面整理与中英文 OCR / Word 转换。零一玩家出品。",
       "language": "Python",
       "stars": 0,
       "forks": 0,
       "issues": 0,
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-01T13:34:31Z",
+      "updatedAt": "2026-12-02T03:02:25Z",
       "weeklyCommits": [
         0,
         0,
@@ -63,10 +63,10 @@
         9,
         73,
         0,
-        0,
-        17,
         2,
-        14,
+        17,
+        10,
+        4,
         1,
         1,
         0,
@@ -79,19 +79,19 @@
         0,
         0,
         0,
-        0
+        2
       ]
     },
     {
       "name": "01PLAYER-Shadow",
       "url": "https://github.com/XiaoSiKe/01PLAYER-Shadow",
-      "description": "零一玩家 Shadow：围绕个人档案连接待办、日程、生活记录与设备。",
+      "description": "一款如影随形的主角式 AI，从极致的个人主义出发，探索以你为中心的软硬件生态。",
       "language": "JavaScript",
       "stars": 0,
       "forks": 1,
-      "issues": 1,
+      "issues": 0,
       "license": "MIT",
-      "updatedAt": "2026-12-01T03:35:40Z",
+      "updatedAt": "2026-12-02T03:01:27Z",
       "weeklyCommits": [
         0,
         0,
@@ -144,7 +144,7 @@
         0,
         0,
         0,
-        0
+        7
       ]
     },
     {
@@ -338,8 +338,8 @@
         0,
         0,
         0,
-        2,
-        5
+        7,
+        0
       ]
     },
     {
@@ -403,8 +403,8 @@
         0,
         0,
         0,
-        2,
-        4
+        6,
+        0
       ]
     },
     {
@@ -468,8 +468,8 @@
         0,
         0,
         0,
-        2,
-        4
+        6,
+        0
       ]
     },
     {
@@ -532,8 +532,8 @@
         0,
         0,
         0,
-        0,
-        2
+        2,
+        0
       ]
     }
   ]

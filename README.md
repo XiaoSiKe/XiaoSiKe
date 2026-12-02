@@ -25,12 +25,12 @@
 
 ### Repositories
 
-<a href="https://github.com/XiaoSiKe/01-huoye">
+<a href="https://github.com/XiaoSiKe/01-print">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/repositories/1-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="./assets/repositories/1-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories/1-dark.svg">
-    <img src="./assets/repositories/1-light.svg" width="100%" alt="01-huoye · Public — 零一活页 · 每一页，都有改写的余地。PDF 编辑、批注、页面整理与中英文 OCR / Word 转换。零一玩家出品。 — Python · 0 stars · 0 forks · 0 open issues and pull requests">
+    <img src="./assets/repositories/1-light.svg" width="100%" alt="01-print · Public — 01-print · 零一活页。PDF 编辑、批注、页面整理与中英文 OCR / Word 转换。零一玩家出品。 — Python · 0 stars · 0 forks · 0 open issues and pull requests">
   </picture>
 </a>
 <a href="https://github.com/XiaoSiKe/01PLAYER-Shadow">
@@ -38,7 +38,7 @@
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/repositories/2-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="./assets/repositories/2-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories/2-dark.svg">
-    <img src="./assets/repositories/2-light.svg" width="100%" alt="01PLAYER-Shadow · Public — 零一玩家 Shadow：围绕个人档案连接待办、日程、生活记录与设备。 — JavaScript · 0 stars · 1 forks · 1 open issues and pull requests">
+    <img src="./assets/repositories/2-light.svg" width="100%" alt="01PLAYER-Shadow · Public — 一款如影随形的主角式 AI，从极致的个人主义出发，探索以你为中心的软硬件生态。 — JavaScript · 0 stars · 1 forks · 0 open issues and pull requests">
   </picture>
 </a>
 <a href="https://github.com/XiaoSiKe/01-update">
