@@ -30,7 +30,7 @@
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/repositories/1-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="./assets/repositories/1-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories/1-dark.svg">
-    <img src="./assets/repositories/1-light.svg" width="100%" alt="zero-one-api · Public — 零一 API：基于 Sub2API 的定制网关、控制台与运维工具 — JavaScript · 3 stars · 0 forks · 1 open issues and pull requests">
+    <img src="./assets/repositories/1-light.svg" width="100%" alt="zero-one-api · Public — 零一 API：基于 Sub2API 的定制网关、控制台与运维工具 — JavaScript · 3 stars · 0 forks · 0 open issues and pull requests">
   </picture>
 </a>
 <a href="https://github.com/XiaoSiKe/zeroone-recorder">
