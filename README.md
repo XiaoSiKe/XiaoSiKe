@@ -25,68 +25,68 @@
 
 ### Repositories
 
-<a href="https://github.com/XiaoSiKe/zero-one-api">
+<a href="https://github.com/XiaoSiKe/01-wechat-layout">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/repositories/1-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="./assets/repositories/1-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories/1-dark.svg">
-    <img src="./assets/repositories/1-light.svg" width="100%" alt="zero-one-api · Public — 零一 API：基于 Sub2API 的定制网关、控制台与运维工具 — JavaScript · 3 stars · 0 forks · 0 open issues and pull requests">
+    <img src="./assets/repositories/1-light.svg" width="100%" alt="01-wechat-layout · Public — 零一公众号排版｜零一玩家的公众号写作与长图 Skill。同一篇稿件，十款版式，离线对比，导出高清 PNG 与分段图。 — Python · 0 stars · 0 forks · 0 open issues and pull requests">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/zeroone-recorder">
+<a href="https://github.com/XiaoSiKe/01-lingguang-prologue">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/repositories/2-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="./assets/repositories/2-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories/2-dark.svg">
-    <img src="./assets/repositories/2-light.svg" width="100%" alt="zeroone-recorder · Public —  — Python · 0 stars · 0 forks · 0 open issues and pull requests">
+    <img src="./assets/repositories/2-light.svg" width="100%" alt="01-lingguang-prologue · Public — 零一·棱光序章｜零一玩家｜01PLAYER · DSH 三角几何开场动效 — Rust · 1 stars · 0 forks · 0 open issues and pull requests">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/01-community-ops">
+<a href="https://github.com/XiaoSiKe/zero-one-orbit-intro">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/repositories/3-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="./assets/repositories/3-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories/3-dark.svg">
-    <img src="./assets/repositories/3-light.svg" width="100%" alt="01-community-ops · Public — 零一玩家社区运营 Skill：总社协作、校园分社试办、骨干培养、活动交付与复盘。 —  · 0 stars · 0 forks · 0 open issues and pull requests">
+    <img src="./assets/repositories/3-light.svg" width="100%" alt="zero-one-orbit-intro · Public — 零一·环轨启序｜零一玩家｜01PLAYER · DSH 黑白机械环轨开场动效 — JavaScript · 1 stars · 0 forks · 0 open issues and pull requests">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/01-print">
+<a href="https://github.com/XiaoSiKe/01-architecture-atlas">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/repositories/4-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="./assets/repositories/4-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories/4-dark.svg">
-    <img src="./assets/repositories/4-light.svg" width="100%" alt="01-print · Public — 01-print · 零一活页。PDF 编辑、批注、页面整理与中英文 OCR / Word 转换。零一玩家出品。 — Python · 0 stars · 0 forks · 0 open issues and pull requests">
+    <img src="./assets/repositories/4-light.svg" width="100%" alt="01-architecture-atlas · Public — 零一·建筑图谱｜零一玩家｜01PLAYER · 九座经典建筑的互动三维图谱与入门课程 — HTML · 1 stars · 0 forks · 0 open issues and pull requests">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/01PLAYER-Shadow">
+<a href="https://github.com/XiaoSiKe/lingyi-shiwen">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/repositories/5-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="./assets/repositories/5-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories/5-dark.svg">
-    <img src="./assets/repositories/5-light.svg" width="100%" alt="01PLAYER-Shadow · Public — 一款如影随形的主角式 AI，从极致的个人主义出发，探索以你为中心的软硬件生态。 — JavaScript · 0 stars · 1 forks · 0 open issues and pull requests">
+    <img src="./assets/repositories/5-light.svg" width="100%" alt="lingyi-shiwen · Public — 零一拾文 · 公众号自适应采集引擎｜Skill 直接调用核心源码，初步雏形开发者 Spark — Python · 1 stars · 1 forks · 0 open issues and pull requests">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/01-update">
+<a href="https://github.com/XiaoSiKe/01-print">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/repositories/6-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="./assets/repositories/6-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories/6-dark.svg">
-    <img src="./assets/repositories/6-light.svg" width="100%" alt="01-update · Public — 零一更新｜项目体检、积累清理、兼容升级、代码收敛与安全发布 Agent Skill — Python · 0 stars · 0 forks · 0 open issues and pull requests">
+    <img src="./assets/repositories/6-light.svg" width="100%" alt="01-print · Public — 01-print · 零一活页。PDF 编辑、批注、页面整理与中英文 OCR / Word 转换。零一玩家出品。 — Python · 1 stars · 0 forks · 0 open issues and pull requests">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/01-slim">
+<a href="https://github.com/XiaoSiKe/zeroone-recorder">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/repositories/7-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="./assets/repositories/7-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories/7-dark.svg">
-    <img src="./assets/repositories/7-light.svg" width="100%" alt="01-slim · Public — 零一精简：轻量的项目目录整理与磁盘清理 Skill，少建目录，保护重要内容。 — Python · 0 stars · 0 forks · 0 open issues and pull requests">
+    <img src="./assets/repositories/7-light.svg" width="100%" alt="zeroone-recorder · Public —  — Python · 1 stars · 0 forks · 0 open issues and pull requests">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/qingan-initiative-civil-service-examination-sprint-coach">
+<a href="https://github.com/XiaoSiKe/01PLAYER-Shadow">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/repositories/8-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="./assets/repositories/8-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories/8-dark.svg">
-    <img src="./assets/repositories/8-light.svg" width="100%" alt="qingan-initiative-civil-service-examination-sprint-coach · Public — 青岸计划·考公冲刺教练（Qing&#39;an Initiative · Civil Service Examination Sprint Coach）— 大学生考公冲刺训练与效率管理 — Python · 6 stars · 0 forks · 1 open issues and pull requests">
+    <img src="./assets/repositories/8-light.svg" width="100%" alt="01PLAYER-Shadow · Public — 一款如影随形的主角式 AI，从极致的个人主义出发，探索以你为中心的软硬件生态。 — JavaScript · 1 stars · 1 forks · 0 open issues and pull requests">
   </picture>
 </a>
 
