@@ -30,7 +30,7 @@
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/repositories/1-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="./assets/repositories/1-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories/1-dark.svg">
-    <img src="./assets/repositories/1-light.svg" width="100%" alt="01-link · Public — 零一畅联 · 01 Link ｜ 福州大学校园网下的 ChatGPT 和 Codex 连接助手。Mac 上双击检测、一键修复，支持撤销和听写排查。 — Python · 0 stars · 0 forks · 0 open issues and pull requests">
+    <img src="./assets/repositories/1-light.svg" width="100%" alt="01-link · Public — 零一畅联 · 01 Link ｜ 福州大学校园网下的 ChatGPT 和 Codex 连接助手。Mac 上双击检测、一键修复，支持撤销和听写排查。 — Swift · 0 stars · 0 forks · 0 open issues and pull requests">
   </picture>
 </a>
 <a href="https://github.com/XiaoSiKe/01-wechat-layout">
