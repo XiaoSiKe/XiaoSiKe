@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-19T06:24:26.261Z",
+  "generatedAt": "2026-12-20T06:31:09.847Z",
   "stats": {
     "name": "01-Yang",
     "username": "XiaoSiKe",
     "avatarUrl": "https://avatars.githubusercontent.com/u/293472279?v=4",
     "bio": "AI 独立开发｜零一玩家 社长",
-    "totalPRs": 272,
-    "totalCommits": 874,
+    "totalPRs": 273,
+    "totalCommits": 885,
     "totalIssues": 2,
     "totalStars": 49,
     "contributedTo": 0,
     "rank": {
       "level": "B+",
-      "percentile": 41.05766046028152,
-      "score": 58.9
+      "percentile": 40.608533521759504,
+      "score": 59.4
     }
   },
   "repositories": [
@@ -142,7 +142,7 @@
         0,
         0,
         0,
-        3
+        4
       ]
     },
     {
@@ -326,8 +326,8 @@
         2,
         0,
         1,
-        0,
         2,
+        0,
         3,
         0,
         1,
@@ -506,9 +506,9 @@
         0,
         0,
         0,
-        0,
-        52,
-        30,
+        4,
+        73,
+        5,
         0,
         2,
         17,
