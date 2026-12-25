@@ -30,23 +30,23 @@
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/repositories/1-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="./assets/repositories/1-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories/1-dark.svg">
-    <img src="./assets/repositories/1-light.svg" width="100%" alt="01-geo-motion · Public — 零一地理推理动态｜从山脊、道路、建筑和光影中读出空间关系，用三维模型呈现地理逻辑推理。 — Python · 2 stars · 0 forks · 0 open issues and pull requests">
-  </picture>
-</a>
-<a href="https://github.com/XiaoSiKe/01-link">
-  <picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/repositories/2-dark-mobile.svg">
-    <source media="(max-width: 767px)" srcset="./assets/repositories/2-light-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories/2-dark.svg">
-    <img src="./assets/repositories/2-light.svg" width="100%" alt="01-link · Public — 零一畅联 · 01 Link ｜ 福州大学校园网下的 ChatGPT 和 Codex 连接助手。Mac 上双击检测、一键修复，支持撤销和听写排查。 — Swift · 1 stars · 0 forks · 0 open issues and pull requests">
+    <img src="./assets/repositories/1-light.svg" width="100%" alt="01-geo-motion · Public — 零一地理推理动态｜从山脊、道路、建筑和光影中读出空间关系，用三维模型呈现地理逻辑推理。 — Python · 3 stars · 0 forks · 0 open issues and pull requests">
   </picture>
 </a>
 <a href="https://github.com/XiaoSiKe/01-wechat-layout">
   <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/repositories/2-dark-mobile.svg">
+    <source media="(max-width: 767px)" srcset="./assets/repositories/2-light-mobile.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories/2-dark.svg">
+    <img src="./assets/repositories/2-light.svg" width="100%" alt="01-wechat-layout · Public — 零一公众号排版｜零一玩家的公众号写作与长图 Skill。同一篇稿件，十款版式，离线对比，导出高清 PNG 与分段图。 — Python · 1 stars · 0 forks · 0 open issues and pull requests">
+  </picture>
+</a>
+<a href="https://github.com/XiaoSiKe/01-link">
+  <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="./assets/repositories/3-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="./assets/repositories/3-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories/3-dark.svg">
-    <img src="./assets/repositories/3-light.svg" width="100%" alt="01-wechat-layout · Public — 零一公众号排版｜零一玩家的公众号写作与长图 Skill。同一篇稿件，十款版式，离线对比，导出高清 PNG 与分段图。 — Python · 0 stars · 0 forks · 0 open issues and pull requests">
+    <img src="./assets/repositories/3-light.svg" width="100%" alt="01-link · Public — 零一畅联 · 01 Link ｜ 福州大学校园网下的 ChatGPT 和 Codex 连接助手。Mac 上双击检测、一键修复，支持撤销和听写排查。 — Swift · 2 stars · 0 forks · 0 open issues and pull requests">
   </picture>
 </a>
 <a href="https://github.com/XiaoSiKe/01-lingguang-prologue">
