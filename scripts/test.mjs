@@ -10,7 +10,6 @@ const introduction = await readFile(path.join(root, "config", "introduction.md")
 const readme = await readFile(path.join(root, "README.md"), "utf8");
 const distReadme = await readFile(path.join(root, "dist", "README.md"), "utf8");
 const card = await readFile(path.join(root, "assets", "github-stats.png"));
-const banner = await readFile(path.join(root, "assets", "01player-banner.png"));
 const snapshot = JSON.parse(await readFile(path.join(root, "dist", "snapshot.json"), "utf8"));
 const workflow = await readFile(path.join(root, ".github", "workflows", "update-profile.yml"), "utf8");
 const deployGuide = await readFile(path.join(root, "docs", "DEPLOY.md"), "utf8");
@@ -25,19 +24,15 @@ assert(card.readUInt32BE(16) === 1226, "The pixel-profile card must be 1226 px w
 assert(card.readUInt32BE(20) === 430, "The pixel-profile card must be 430 px high.");
 assert(card.length > 50_000, "The generated stats card is unexpectedly small.");
 
-assert(banner.subarray(0, 8).equals(pngSignature), "The 01PLAYER banner is not a valid PNG.");
-
 assert(snapshot.stats.username === config.username, "Snapshot does not match this profile.");
 const generated = renderReadmes(introduction, snapshot);
 assert(readme === generated.readme && distReadme === generated.illustrated, "Regenerate both views from the same snapshot.");
 for (const page of [readme, distReadme]) {
-  assert(page.includes(introduction.trim()), "Both views must include the complete introduction.");
+  const content = page.slice(page.indexOf("-->") + 3).trimStart();
+  assert(content.startsWith(introduction.trim()), "Both views must open directly with the introduction.");
   assert(!/查看图文版|全部仓库|\?tab=repositories|\/blob\/main\/dist\/README\.md/.test(page), "Do not add profile navigation buttons.");
 }
-const bannerMarkdown = "![零一玩家 01PLAYER 横幅](./assets/01player-banner.png)";
-const profileContent = readme.slice(readme.indexOf("-->") + 3).trimStart();
-assert(profileContent.startsWith(`${bannerMarkdown}\n\n${introduction.trim()}`), "Only the original banner should precede the introduction.");
-assert(!/<(?:img|picture|source|iframe|object|video|embed)\b|!\[|raw\.githubusercontent\.com/i.test(profileContent.slice(bannerMarkdown.length)),
+assert(!/<(?:img|picture|source|iframe|object|video|embed)\b|!\[|raw\.githubusercontent\.com/i.test(readme),
   "Keep the introduction, statistics and repository links independent of image requests.");
 const overview = readme.indexOf("## GitHub 概览");
 const projects = readme.indexOf("## 最近更新的项目");
@@ -46,11 +41,10 @@ for (const metric of ["totalStars", "totalCommits", "totalPRs", "totalIssues"]) 
   const value = snapshot.stats[metric];
   assert(Number.isInteger(value) && value >= 0 && readme.slice(overview, projects).includes(`**${value}**`), `Missing native statistic: ${metric}`);
 }
-const bannerPosition = distReadme.indexOf('src="../assets/01player-banner.png"');
 const cardPosition = distReadme.indexOf('src="../assets/github-stats.png"');
 const introPosition = distReadme.indexOf(introduction.trim());
-assert(bannerPosition >= 0 && bannerPosition < introPosition && introPosition < cardPosition && cardPosition < distReadme.indexOf("### Repositories"),
-  "The illustrated view must keep the banner, introduction, card and repositories in order.");
+assert(introPosition < cardPosition && cardPosition < distReadme.indexOf("### Repositories"),
+  "The illustrated view must keep the introduction, card and repositories in order.");
 assert(!readme.includes("01-ai-club.png"), "README still references the removed club poster.");
 assert(!readme.includes("这句话加粗") && !readme.includes("&#x20;"), "Editing instructions and pasted whitespace entities must not appear in the profile.");
 assert(!readme.includes("这场 AI 革命"), "README still contains the removed manifesto line.");

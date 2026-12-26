@@ -1,7 +1,5 @@
 <!-- Generated automatically. Edit config/introduction.md to update the introduction. -->
 
-<p align="center"><img src="../assets/01player-banner.png" alt="零一玩家 01PLAYER" width="100%"></p>
-
 ### 1、大家好，江湖人称“零一扬”，也可以叫我“扬子”。
 
 **一个爱折腾的 AI 爱好者，一个爱思考的普通人，也是一个年少轻狂的大学生！**

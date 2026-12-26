@@ -5,10 +5,7 @@ const notice = "<!-- Generated automatically. Edit config/introduction.md to upd
 export function renderReadmes(introduction, { generatedAt, stats, repositories }) {
   const year = generatedAt.slice(0, 4);
 
-  // The original banner is the only image on the profile.
   const readme = `${notice}
-
-![零一玩家 01PLAYER 横幅](./assets/01player-banner.png)
 
 ${introduction.trim()}
 
@@ -22,8 +19,6 @@ ${renderRepositoryList(repositories)}
 `;
 
   const illustrated = `${notice}
-
-<p align="center"><img src="../assets/01player-banner.png" alt="零一玩家 01PLAYER" width="100%"></p>
 
 ${introduction.trim()}
 
