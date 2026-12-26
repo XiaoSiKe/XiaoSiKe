@@ -18,7 +18,7 @@
 <br>
 
 <div align="center">
-  <img src="../assets/github-stats.png" width="100%" alt="GitHub 统计 · 55 Stars · 2026 年 903 次提交 · 275 PR · 2 Issues · 近一年参与的外部仓库 0 · 估算等级 B+">
+  <img src="../assets/github-stats.png" width="100%" alt="GitHub 统计 · 55 Stars · 2026 年 904 次提交 · 275 PR · 2 Issues · 近一年参与的外部仓库 0 · 估算等级 B+">
 </div>
 
 ### Repositories
