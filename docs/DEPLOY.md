@@ -4,9 +4,11 @@ GitHub renders this README as the profile because the public repository is named
 
 ## How it updates
 
-The **Refresh pixel profile** workflow runs once per day at 09:17 Asia/Shanghai (01:17 UTC), and remains available for manual dispatch. It builds the profile README from `config/introduction.md`. It opens with the banner in `assets/01player-banner.png`, followed by the author's current work and the founding purpose of the 01PLAYER community.
+The **Refresh pixel profile** workflow runs once per day at 09:17 Asia/Shanghai (01:17 UTC), and remains available for manual dispatch. It generates two views from the same introduction and public data snapshot.
 
-The data pipeline refreshes the original `pixel-profile@1.3.0` statistics card, repository SVG assets, and snapshot. After the introduction, the visible README displays the statistics card and eight recently updated public repositories as clickable vertical rows with real weekly commit curves. Repository rows provide light, dark, and mobile picture sources. A final link opens GitHub's complete repository tab.
+- `README.md` is the default GitHub profile. The heading, statistics and eight recently updated projects are ordinary text and links. The page remains readable when the raw image host returns errors. Keep it free of embedded images.
+- `dist/README.md` is the optional illustrated view. It references the banner, the pixel-profile card and clickable repository SVGs under `../assets/`. The pictures adapt to light and dark themes and screen width. A return link is available above the introduction.
+- The workflow validates both views before publishing a single commit. If generation or validation fails, visitors still get the last successful version.
 
 The workflow only needs the repository-scoped `GITHUB_TOKEN` supplied by GitHub Actions. No personal token is stored as a repository secret.
 
@@ -21,8 +23,11 @@ Only metrics actually returned by those public endpoints are written to the snap
 ## Local commands
 
 ```bash
-GH_TOKEN="..." npm run generate
+npm ci
+npm run generate
 npm test
 ```
 
-Edit the profile text in `config/introduction.md`, then generate the README files. Supporting repository limits, exclusions, and card colors remain in `config/profile.json`, with row rendering in `scripts/repositories.mjs`. The generated `assets/repositories/` directory is replaced on each run so removed entries leave no stale assets.
+For layout changes, run `npm run generate -- --from-snapshot` and `npm test` to regenerate both views offline using the committed data and artwork. The regular generation command refreshes the data and artwork first.
+
+Edit the shared text in `config/introduction.md`, the page templates in `scripts/profile.mjs`, and the repository rows in `scripts/repositories.mjs`. Limits, exclusions and card colors live in `config/profile.json`. The generated `assets/repositories/` directory is replaced on each live refresh.

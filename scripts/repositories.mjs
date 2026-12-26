@@ -115,10 +115,29 @@ export function renderRepositorySvg(repository, { theme = "dark", compact = fals
 `;
 }
 
+// A raw HTML block keeps punctuation in descriptions literal, including Markdown image syntax.
 export function renderRepositoryList(repositories) {
+  return repositories.map((repo) => {
+    const details = [
+      `★ ${repo.stars}`,
+      repo.forks ? `Fork ${repo.forks}` : null,
+      repo.issues ? `待处理的 Issue 和 PR ${repo.issues}` : null,
+      repo.license,
+      `更新于 ${repo.updatedAt.slice(0, 10)}`
+    ].filter(Boolean).map(escape).join(" · ");
+    const language = repo.language ? ` &nbsp; <code>${escape(repo.language)}</code>` : "";
+    const description = repo.description.replace(/\s+/g, " ").trim();
+    return `<p>
+  <strong><a href="${escape(repo.url)}">${escape(repo.name)}</a></strong>${language}<br>
+  ${description ? `${escape(description)}<br>\n  ` : ""}<sub>${details}</sub>
+</p>`;
+  }).join("\n\n");
+}
+
+export function renderRepositoryPictures(repositories) {
   return repositories.map((repository, index) => {
-    const asset = `./assets/repositories/${index + 1}`;
-    const alt = `${repository.name} · Public — ${repository.description} — ${repository.language || ""} · ${repository.stars} stars · ${repository.forks} forks · ${repository.issues} open issues and pull requests`;
+    const asset = `../assets/repositories/${index + 1}`;
+    const alt = `${repository.name} · ${repository.language || "Public"} · ★ ${repository.stars}`;
     return `<a href="${escape(repository.url)}">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="${asset}-dark-mobile.svg">

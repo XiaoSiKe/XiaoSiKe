@@ -1,8 +1,8 @@
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
-import { renderStats } from "pixel-profile";
-import { renderRepositoryList, renderRepositorySvg, selectRepositories } from "./repositories.mjs";
+import { renderReadmes } from "./profile.mjs";
+import { renderRepositorySvg, selectRepositories } from "./repositories.mjs";
 
 const root = process.cwd();
 const config = JSON.parse(await readFile(path.join(root, "config", "profile.json"), "utf8"));
@@ -121,101 +121,75 @@ async function getPublicRepositories(username) {
   return repositories.filter((repository) => !repository.private);
 }
 
-function escapeHtml(value) {
-  return String(value ?? "")
-    .replaceAll("&", "&amp;")
-    .replaceAll("<", "&lt;")
-    .replaceAll(">", "&gt;")
-    .replaceAll('"', "&quot;")
-    .replaceAll("'", "&#39;");
-}
+const snapshotPath = path.join(root, "dist", "snapshot.json");
 
-function renderReadme(repositories) {
-  return `<!-- Generated automatically. Edit config/introduction.md to update the introduction. -->
+async function refreshSnapshot() {
+  const generatedAt = new Date().toISOString();
+  const [user, repositories] = await Promise.all([
+    github(`/users/${encodeURIComponent(config.username)}`),
+    getPublicRepositories(config.username)
+  ]);
+  const listedRepositories = await Promise.all(
+    selectRepositories(repositories, config).map(async (repository) => {
+      const participation = await github(
+        `/repos/${encodeURIComponent(config.username)}/${encodeURIComponent(repository.name)}/stats/participation`,
+        { optional: true }
+      ).catch(() => null);
+      return {
+        name: repository.name,
+        url: repository.html_url,
+        description: repository.description || "",
+        language: repository.language,
+        stars: repository.stargazers_count,
+        forks: repository.forks_count,
+        issues: repository.open_issues_count,
+        license: repository.license?.spdx_id === "NOASSERTION" ? null : repository.license?.spdx_id,
+        updatedAt: repository.updated_at,
+        weeklyCommits: Array.isArray(participation?.all) ? participation.all : null
+      };
+    })
+  );
+  const stats = await collectPublicStats(user, repositories);
+  const { renderStats } = await import("pixel-profile");
+  const card = await renderStats(stats, {
+    background: config.card.background,
+    color: config.card.color,
+    screenEffect: config.card.screenEffect,
+    pixelateAvatar: config.card.pixelateAvatar,
+    includeAllCommits: false,
+    isFastMode: true
+  });
 
-${introduction.trim()}
-
-<br>
-
-<div align="center">
-  <img src="./assets/github-stats.png" width="100%" alt="${escapeHtml(config.username)} 的像素风 GitHub 数据卡，包含 Star、提交、PR、Issue、贡献仓库与等级统计">
-</div>
-
-### Repositories
-
-${renderRepositoryList(repositories)}
-
-[View all repositories →](https://github.com/${encodeURIComponent(config.username)}?tab=repositories)
-`;
-}
-
-const generatedAt = new Date().toISOString();
-const [user, repositories] = await Promise.all([
-  github(`/users/${encodeURIComponent(config.username)}`),
-  getPublicRepositories(config.username)
-]);
-const listedRepositories = await Promise.all(
-  selectRepositories(repositories, config).map(async (repository) => {
-    const participation = await github(
-      `/repos/${encodeURIComponent(config.username)}/${encodeURIComponent(repository.name)}/stats/participation`,
-      { optional: true }
-    ).catch(() => null);
-    return {
-      name: repository.name,
-      url: repository.html_url,
-      description: repository.description || "",
-      language: repository.language,
-      stars: repository.stargazers_count,
-      forks: repository.forks_count,
-      issues: repository.open_issues_count,
-      license: repository.license?.spdx_id === "NOASSERTION" ? null : repository.license?.spdx_id,
-      updatedAt: repository.updated_at,
-      weeklyCommits: Array.isArray(participation?.all) ? participation.all : null
-    };
-  })
-);
-const stats = await collectPublicStats(user, repositories);
-const card = await renderStats(stats, {
-  background: config.card.background,
-  color: config.card.color,
-  screenEffect: config.card.screenEffect,
-  pixelateAvatar: config.card.pixelateAvatar,
-  includeAllCommits: false,
-  isFastMode: true
-});
-const readme = renderReadme(listedRepositories);
-
-await mkdir(path.join(root, "assets"), { recursive: true });
-await mkdir(path.join(root, "dist"), { recursive: true });
-const repositoryAssets = path.join(root, "assets", "repositories");
-await rm(repositoryAssets, { recursive: true, force: true });
-await mkdir(repositoryAssets, { recursive: true });
-await Promise.all([
-  ...listedRepositories.flatMap((repository, index) =>
-    ["dark", "light"].flatMap((theme) =>
-      [false, true].map((compact) =>
-        writeFile(
-          path.join(repositoryAssets, `${index + 1}-${theme}${compact ? "-mobile" : ""}.svg`),
-          renderRepositorySvg(repository, { theme, compact })
+  await mkdir(path.join(root, "assets"), { recursive: true });
+  await mkdir(path.join(root, "dist"), { recursive: true });
+  const repositoryAssets = path.join(root, "assets", "repositories");
+  await rm(repositoryAssets, { recursive: true, force: true });
+  await mkdir(repositoryAssets, { recursive: true });
+  await Promise.all([
+    ...listedRepositories.flatMap((repository, index) =>
+      ["dark", "light"].flatMap((theme) =>
+        [false, true].map((compact) =>
+          writeFile(
+            path.join(repositoryAssets, `${index + 1}-${theme}${compact ? "-mobile" : ""}.svg`),
+            renderRepositorySvg(repository, { theme, compact })
+          )
         )
       )
-    )
-  ),
-  writeFile(path.join(root, "assets", "github-stats.png"), card),
+    ),
+    writeFile(path.join(root, "assets", "github-stats.png"), card)
+  ]);
+  const snapshot = { generatedAt, stats, repositories: listedRepositories };
+  await writeFile(snapshotPath, `${JSON.stringify(snapshot, null, 2)}\n`);
+  return snapshot;
+}
+
+const snapshot = process.argv.includes("--from-snapshot")
+  ? JSON.parse(await readFile(snapshotPath, "utf8"))
+  : await refreshSnapshot();
+const { readme, illustrated } = renderReadmes(introduction, snapshot);
+await Promise.all([
   writeFile(path.join(root, "README.md"), readme),
-  writeFile(path.join(root, "dist", "README.md"), readme),
-  writeFile(
-    path.join(root, "dist", "snapshot.json"),
-    `${JSON.stringify(
-      {
-        generatedAt,
-        stats,
-        repositories: listedRepositories
-      },
-      null,
-      2
-    )}\n`
-  )
+  writeFile(path.join(root, "dist", "README.md"), illustrated)
 ]);
 
-console.log(`Generated the profile introduction, statistics card, and ${listedRepositories.length} repository rows for ${config.username}.`);
+console.log(`Generated both profile views with ${snapshot.repositories.length} repositories for ${config.username}.`);

@@ -1,7 +1,8 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
-import { renderRepositorySvg, selectRepositories } from "./repositories.mjs";
+import { renderReadmes } from "./profile.mjs";
+import { renderRepositoryList, renderRepositorySvg, selectRepositories } from "./repositories.mjs";
 
 const root = process.cwd();
 const config = JSON.parse(await readFile(path.join(root, "config", "profile.json"), "utf8"));
@@ -26,16 +27,32 @@ assert(card.length > 50_000, "The generated stats card is unexpectedly small.");
 
 assert(banner.subarray(0, 8).equals(pngSignature), "The 01PLAYER banner is not a valid PNG.");
 
-assert(readme === distReadme, "README.md and dist/README.md must be identical.");
-assert(readme.slice(readme.indexOf("-->") + 3).trimStart().startsWith(introduction.trim()), "README must open with the complete profile introduction.");
-assert(introduction.startsWith("![零一玩家 01PLAYER 横幅](./assets/01player-banner.png)\n\n"), "The profile must place the 01PLAYER banner above the introduction text.");
+assert(snapshot.stats.username === config.username, "Snapshot does not match this profile.");
+const generated = renderReadmes(introduction, snapshot);
+assert(readme === generated.readme && distReadme === generated.illustrated, "Regenerate both views from the same snapshot.");
+for (const page of [readme, distReadme]) {
+  assert(page.includes(introduction.trim()), "Both views must include the complete introduction.");
+  assert(page.includes(`https://github.com/${config.username}?tab=repositories`), "Missing repository tab.");
+}
+assert(readme.includes('<h1 align="center">🎮 零一玩家 · 01PLAYER</h1>'), "Missing native brand heading.");
+assert(readme.includes(`href="https://github.com/${config.username}/${config.username}/blob/main/dist/README.md"`), "Missing illustrated view link.");
+assert(distReadme.includes(`href="https://github.com/${config.username}"`), "Missing link back to the profile.");
+assert(!/<(?:img|picture|source|iframe|object|video|embed)\b|!\[|raw\.githubusercontent\.com/i.test(readme),
+  "Keep the profile independent of image and embed requests.");
+const overview = readme.indexOf("## GitHub 概览");
+const projects = readme.indexOf("## 最近更新的项目");
+assert(overview > readme.indexOf(introduction.trim()) && projects > overview, "Unexpected profile section order.");
+for (const metric of ["totalStars", "totalCommits", "totalPRs", "totalIssues"]) {
+  const value = snapshot.stats[metric];
+  assert(Number.isInteger(value) && value >= 0 && readme.slice(overview, projects).includes(`**${value}**`), `Missing native statistic: ${metric}`);
+}
+const bannerPosition = distReadme.indexOf('src="../assets/01player-banner.png"');
+const cardPosition = distReadme.indexOf('src="../assets/github-stats.png"');
+const introPosition = distReadme.indexOf(introduction.trim());
+assert(bannerPosition >= 0 && bannerPosition < introPosition && introPosition < cardPosition && cardPosition < distReadme.indexOf("### Repositories"),
+  "The illustrated view must keep the banner, introduction, card and repositories in order.");
 assert(!readme.includes("01-ai-club.png"), "README still references the removed club poster.");
 assert(!readme.includes("这句话加粗") && !readme.includes("&#x20;"), "Editing instructions and pasted whitespace entities must not appear in the profile.");
-const introductionEnd = readme.indexOf(introduction.trim()) + introduction.trim().length;
-const statisticsPosition = readme.indexOf("./assets/github-stats.png");
-const repositoriesPosition = readme.indexOf("### Repositories");
-assert(statisticsPosition > introductionEnd && repositoriesPosition > statisticsPosition, "The profile must display the profile introduction, statistics card, and vertical repository list in order.");
-assert(readme.includes(`https://github.com/${config.username}?tab=repositories`), "README must link to the complete repository tab.");
 assert(!readme.includes("这场 AI 革命"), "README still contains the removed manifesto line.");
 assert(!readme.includes("AI 独立开发｜零一 AI 日新社 社长"), "README still contains the removed role line.");
 assert(!readme.includes("以 AI 为引擎"), "README still contains the old motto.");
@@ -44,13 +61,17 @@ assert(snapshot.repositories.length > 0 && snapshot.repositories.length <= confi
 for (const [index, repository] of snapshot.repositories.entries()) {
   assert(!config.excludeRepositories.includes(repository.name), "An excluded repository appears in the list.");
   assert(repository.url === `https://github.com/${config.username}/${repository.name}`, "Repository link is invalid.");
-  assert(readme.includes(`href="${repository.url}"`), "Every listed repository must have a clickable row in the README.");
+  const link = `href="${repository.url}"`;
+  assert(readme.indexOf(link) > projects && readme.includes(`${link}>${repository.name}</a>`), "Missing text link to repository.");
+  assert(distReadme.includes(link), "Missing illustrated repository link.");
+  const row = renderRepositoryList([repository]);
+  assert(readme.includes(row) && row.includes(`★ ${repository.stars}`) && row.includes(repository.updatedAt.slice(0, 10)), "Missing native repository details.");
   assert(repository.weeklyCommits === null || repository.weeklyCommits.every((count) => Number.isFinite(count) && count >= 0), "Commit activity contains invalid values.");
   for (const theme of ["dark", "light"]) {
     for (const suffix of ["", "-mobile"]) {
-      const asset = `./assets/repositories/${index + 1}-${theme}${suffix}.svg`;
-      const svg = await readFile(path.join(root, asset), "utf8");
-      assert(readme.includes(asset), `README must display the generated repository source: ${asset}`);
+      const asset = `../assets/repositories/${index + 1}-${theme}${suffix}.svg`;
+      const svg = await readFile(path.join(root, "dist", asset), "utf8");
+      assert(distReadme.includes(asset), `Illustrated view must display the generated repository source: ${asset}`);
       assert(svg.startsWith('<svg xmlns="http://www.w3.org/2000/svg"'), `Invalid SVG: ${asset}`);
       assert(svg.includes('aria-labelledby="title description"'), `SVG is missing accessible labels: ${asset}`);
     }
@@ -67,6 +88,13 @@ const selected = selectRepositories([
 ], { excludeRepositories: ["excluded-fixture"], repositoryLimit: 2 });
 assert(selected.map((repository) => repository.name).join(",") === "latest-public,middle-public", "Repository selection must exclude private repositories, respect exclusions, sort by update, and apply the limit.");
 const svgFixture = { ...snapshot.repositories[0], name: 'long-repository-name-'.repeat(4), description: '<script>alert("test")</script> & 中文简介'.repeat(8), weeklyCommits: null };
+const nativeFixture = renderRepositoryList([{
+  ...svgFixture, description: '中文简介 <img src="x"> & "test"\n\n下一段', language: null, license: null
+}]);
+assert(!nativeFixture.includes("<img") && nativeFixture.includes("&lt;img") && nativeFixture.includes("&amp;") &&
+  nativeFixture.includes("下一段") && !nativeFixture.includes("\n\n"), "Descriptions must stay literal inside one text row.");
+const emptyFixture = renderRepositoryList([{ ...svgFixture, description: "", language: null }]);
+assert(!emptyFixture.includes("<code>") && !emptyFixture.includes("null"), "Do not print missing metadata.");
 const mobileSvg = renderRepositorySvg(svgFixture, { compact: true });
 assert(!mobileSvg.includes("<script>"), "Repository content must be XML-escaped.");
 assert(mobileSvg.includes("&lt;script&gt;"), "Escaped descriptions must remain readable.");
