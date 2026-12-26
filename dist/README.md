@@ -22,73 +22,73 @@
 <br>
 
 <div align="center">
-  <img src="../assets/github-stats.png" width="100%" alt="GitHub 统计 · 55 Stars · 2026 年 901 次提交 · 275 PR · 2 Issues · 近一年参与的外部仓库 0 · 估算等级 B+">
+  <img src="../assets/github-stats.png" width="100%" alt="GitHub 统计 · 55 Stars · 2026 年 902 次提交 · 275 PR · 2 Issues · 近一年参与的外部仓库 0 · 估算等级 B+">
 </div>
 
 ### Repositories
 
-<a href="https://github.com/XiaoSiKe/01-geo-motion">
+<a href="https://github.com/XiaoSiKe/01-tuwen">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="../assets/repositories/1-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="../assets/repositories/1-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="../assets/repositories/1-dark.svg">
-    <img src="../assets/repositories/1-light.svg" width="100%" alt="01-geo-motion · Python · ★ 3">
+    <img src="../assets/repositories/1-light.svg" width="100%" alt="01-tuwen · HTML · ★ 0">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/01-wechat-layout">
+<a href="https://github.com/XiaoSiKe/01-geo-motion">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="../assets/repositories/2-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="../assets/repositories/2-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="../assets/repositories/2-dark.svg">
-    <img src="../assets/repositories/2-light.svg" width="100%" alt="01-wechat-layout · Python · ★ 1">
+    <img src="../assets/repositories/2-light.svg" width="100%" alt="01-geo-motion · Python · ★ 3">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/01-link">
+<a href="https://github.com/XiaoSiKe/01-wechat-layout">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="../assets/repositories/3-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="../assets/repositories/3-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="../assets/repositories/3-dark.svg">
-    <img src="../assets/repositories/3-light.svg" width="100%" alt="01-link · Swift · ★ 2">
+    <img src="../assets/repositories/3-light.svg" width="100%" alt="01-wechat-layout · Python · ★ 1">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/01-lingguang-prologue">
+<a href="https://github.com/XiaoSiKe/01-link">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="../assets/repositories/4-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="../assets/repositories/4-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="../assets/repositories/4-dark.svg">
-    <img src="../assets/repositories/4-light.svg" width="100%" alt="01-lingguang-prologue · Rust · ★ 1">
+    <img src="../assets/repositories/4-light.svg" width="100%" alt="01-link · Swift · ★ 2">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/zero-one-orbit-intro">
+<a href="https://github.com/XiaoSiKe/01-lingguang-prologue">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="../assets/repositories/5-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="../assets/repositories/5-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="../assets/repositories/5-dark.svg">
-    <img src="../assets/repositories/5-light.svg" width="100%" alt="zero-one-orbit-intro · JavaScript · ★ 1">
+    <img src="../assets/repositories/5-light.svg" width="100%" alt="01-lingguang-prologue · Rust · ★ 1">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/01-architecture-atlas">
+<a href="https://github.com/XiaoSiKe/zero-one-orbit-intro">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="../assets/repositories/6-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="../assets/repositories/6-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="../assets/repositories/6-dark.svg">
-    <img src="../assets/repositories/6-light.svg" width="100%" alt="01-architecture-atlas · HTML · ★ 1">
+    <img src="../assets/repositories/6-light.svg" width="100%" alt="zero-one-orbit-intro · JavaScript · ★ 1">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/lingyi-shiwen">
+<a href="https://github.com/XiaoSiKe/01-architecture-atlas">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="../assets/repositories/7-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="../assets/repositories/7-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="../assets/repositories/7-dark.svg">
-    <img src="../assets/repositories/7-light.svg" width="100%" alt="lingyi-shiwen · Python · ★ 1">
+    <img src="../assets/repositories/7-light.svg" width="100%" alt="01-architecture-atlas · HTML · ★ 1">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/01-print">
+<a href="https://github.com/XiaoSiKe/lingyi-shiwen">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="../assets/repositories/8-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="../assets/repositories/8-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="../assets/repositories/8-dark.svg">
-    <img src="../assets/repositories/8-light.svg" width="100%" alt="01-print · Python · ★ 1">
+    <img src="../assets/repositories/8-light.svg" width="100%" alt="lingyi-shiwen · Python · ★ 1">
   </picture>
 </a>
 

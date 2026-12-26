@@ -21,9 +21,15 @@
 
 ## GitHub 概览
 
-**55**&nbsp;Stars　 **275**&nbsp;PR　 **2**&nbsp;Issues　 **901**&nbsp;Commits&nbsp;(2026)　 估算等级&nbsp;**B+**
+**55**&nbsp;Stars　 **275**&nbsp;PR　 **2**&nbsp;Issues　 **902**&nbsp;Commits&nbsp;(2026)　 估算等级&nbsp;**B+**
 
 ## 最近更新的项目
+
+<p>
+  <strong><a href="https://github.com/XiaoSiKe/01-tuwen">01-tuwen</a></strong> &nbsp; <code>HTML</code><br>
+  零一图文 · 把中文文案排成黑底抖音图文，支持离线预览、自然分页与 4K PNG 导出。<br>
+  <sub>★ 0 · 更新于 2026-12-26</sub>
+</p>
 
 <p>
   <strong><a href="https://github.com/XiaoSiKe/01-geo-motion">01-geo-motion</a></strong> &nbsp; <code>Python</code><br>
@@ -65,12 +71,6 @@
   <strong><a href="https://github.com/XiaoSiKe/lingyi-shiwen">lingyi-shiwen</a></strong> &nbsp; <code>Python</code><br>
   零一拾文 · 公众号自适应采集引擎｜Skill 直接调用核心源码，初步雏形开发者 Spark<br>
   <sub>★ 1 · Fork 1 · 更新于 2026-12-15</sub>
-</p>
-
-<p>
-  <strong><a href="https://github.com/XiaoSiKe/01-print">01-print</a></strong> &nbsp; <code>Python</code><br>
-  01-print · 零一活页。PDF 编辑、批注、页面整理与中英文 OCR / Word 转换。零一玩家出品。<br>
-  <sub>★ 1 · AGPL-3.0 · 更新于 2026-12-15</sub>
 </p>
 
 [查看全部仓库 →](https://github.com/XiaoSiKe?tab=repositories)
