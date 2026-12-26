@@ -1,8 +1,6 @@
 <!-- Generated automatically. Edit config/introduction.md to update the introduction. -->
 
-<h1 align="center">🎮 零一玩家 · 01PLAYER</h1>
-
-<p align="center"><a href="https://github.com/XiaoSiKe?tab=repositories">全部仓库</a> &nbsp;·&nbsp; <a href="https://github.com/XiaoSiKe/XiaoSiKe/blob/main/dist/README.md">查看图文版</a></p>
+![零一玩家 01PLAYER 横幅](./assets/01player-banner.png)
 
 ### 1、大家好，江湖人称“零一扬”，也可以叫我“扬子”。
 
@@ -72,5 +70,3 @@
   零一拾文 · 公众号自适应采集引擎｜Skill 直接调用核心源码，初步雏形开发者 Spark<br>
   <sub>★ 1 · Fork 1 · 更新于 2026-12-15</sub>
 </p>
-
-[查看全部仓库 →](https://github.com/XiaoSiKe?tab=repositories)

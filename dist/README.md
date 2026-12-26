@@ -2,8 +2,6 @@
 
 <p align="center"><img src="../assets/01player-banner.png" alt="零一玩家 01PLAYER" width="100%"></p>
 
-<p align="center"><a href="https://github.com/XiaoSiKe">返回个人主页</a> &nbsp;·&nbsp; <a href="https://github.com/XiaoSiKe?tab=repositories">全部仓库</a></p>
-
 ### 1、大家好，江湖人称“零一扬”，也可以叫我“扬子”。
 
 **一个爱折腾的 AI 爱好者，一个爱思考的普通人，也是一个年少轻狂的大学生！**
@@ -91,5 +89,3 @@
     <img src="../assets/repositories/8-light.svg" width="100%" alt="lingyi-shiwen · Python · ★ 1">
   </picture>
 </a>
-
-[查看全部仓库 →](https://github.com/XiaoSiKe?tab=repositories)

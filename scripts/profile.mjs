@@ -3,17 +3,12 @@ import { renderRepositoryList, renderRepositoryPictures } from "./repositories.m
 const notice = "<!-- Generated automatically. Edit config/introduction.md to update the introduction. -->";
 
 export function renderReadmes(introduction, { generatedAt, stats, repositories }) {
-  const profile = `https://github.com/${encodeURIComponent(stats.username)}`;
-  const all = `${profile}?tab=repositories`;
-  const gallery = `${profile}/${encodeURIComponent(stats.username)}/blob/main/dist/README.md`;
   const year = generatedAt.slice(0, 4);
 
-  // The profile must remain complete even when GitHub's image hosts are unavailable.
+  // The original banner is the only image on the profile.
   const readme = `${notice}
 
-<h1 align="center">🎮 零一玩家 · 01PLAYER</h1>
-
-<p align="center"><a href="${all}">全部仓库</a> &nbsp;·&nbsp; <a href="${gallery}">查看图文版</a></p>
+![零一玩家 01PLAYER 横幅](./assets/01player-banner.png)
 
 ${introduction.trim()}
 
@@ -24,15 +19,11 @@ ${introduction.trim()}
 ## 最近更新的项目
 
 ${renderRepositoryList(repositories)}
-
-[查看全部仓库 →](${all})
 `;
 
   const illustrated = `${notice}
 
 <p align="center"><img src="../assets/01player-banner.png" alt="零一玩家 01PLAYER" width="100%"></p>
-
-<p align="center"><a href="${profile}">返回个人主页</a> &nbsp;·&nbsp; <a href="${all}">全部仓库</a></p>
 
 ${introduction.trim()}
 
@@ -45,8 +36,6 @@ ${introduction.trim()}
 ### Repositories
 
 ${renderRepositoryPictures(repositories)}
-
-[查看全部仓库 →](${all})
 `;
 
   return { readme, illustrated };

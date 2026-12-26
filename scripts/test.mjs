@@ -32,13 +32,13 @@ const generated = renderReadmes(introduction, snapshot);
 assert(readme === generated.readme && distReadme === generated.illustrated, "Regenerate both views from the same snapshot.");
 for (const page of [readme, distReadme]) {
   assert(page.includes(introduction.trim()), "Both views must include the complete introduction.");
-  assert(page.includes(`https://github.com/${config.username}?tab=repositories`), "Missing repository tab.");
+  assert(!/查看图文版|全部仓库|\?tab=repositories|\/blob\/main\/dist\/README\.md/.test(page), "Do not add profile navigation buttons.");
 }
-assert(readme.includes('<h1 align="center">🎮 零一玩家 · 01PLAYER</h1>'), "Missing native brand heading.");
-assert(readme.includes(`href="https://github.com/${config.username}/${config.username}/blob/main/dist/README.md"`), "Missing illustrated view link.");
-assert(distReadme.includes(`href="https://github.com/${config.username}"`), "Missing link back to the profile.");
-assert(!/<(?:img|picture|source|iframe|object|video|embed)\b|!\[|raw\.githubusercontent\.com/i.test(readme),
-  "Keep the profile independent of image and embed requests.");
+const bannerMarkdown = "![零一玩家 01PLAYER 横幅](./assets/01player-banner.png)";
+const profileContent = readme.slice(readme.indexOf("-->") + 3).trimStart();
+assert(profileContent.startsWith(`${bannerMarkdown}\n\n${introduction.trim()}`), "Only the original banner should precede the introduction.");
+assert(!/<(?:img|picture|source|iframe|object|video|embed)\b|!\[|raw\.githubusercontent\.com/i.test(profileContent.slice(bannerMarkdown.length)),
+  "Keep the introduction, statistics and repository links independent of image requests.");
 const overview = readme.indexOf("## GitHub 概览");
 const projects = readme.indexOf("## 最近更新的项目");
 assert(overview > readme.indexOf(introduction.trim()) && projects > overview, "Unexpected profile section order.");

@@ -6,8 +6,8 @@ GitHub renders this README as the profile because the public repository is named
 
 The **Refresh pixel profile** workflow runs once per day at 09:17 Asia/Shanghai (01:17 UTC), and remains available for manual dispatch. It generates two views from the same introduction and public data snapshot.
 
-- `README.md` is the default GitHub profile. The heading, statistics and eight recently updated projects are ordinary text and links. The page remains readable when the raw image host returns errors. Keep it free of embedded images.
-- `dist/README.md` is the optional illustrated view. It references the banner, the pixel-profile card and clickable repository SVGs under `../assets/`. The pictures adapt to light and dark themes and screen width. A return link is available above the introduction.
+- `README.md` is the default GitHub profile. The original 01PLAYER banner is its only image. The introduction, statistics and eight recent projects remain readable if the image host is unavailable.
+- `dist/README.md` is the optional illustrated view. It references the banner, the pixel-profile card and clickable repository SVGs under `../assets/`. The pictures adapt to light and dark themes and screen width.
 - The workflow validates both views before publishing a single commit. If generation or validation fails, visitors still get the last successful version.
 
 The workflow only needs the repository-scoped `GITHUB_TOKEN` supplied by GitHub Actions. No personal token is stored as a repository secret.
