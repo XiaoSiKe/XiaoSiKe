@@ -7,7 +7,7 @@
 ### 2、目前我主要在做些什么？
 
 **「零一玩家智能科技」创始人兼CEO、创办与运营「零一玩家」AI 共创社区；**\
-**开发「零一玩家 Shadow」、金融投资以及运营自媒体。**
+**开发「Shadow」、金融投资以及运营自媒体。**
 
 ### 3、我的初心，「让技术进步成为每个人的机会」！
 
@@ -17,13 +17,13 @@
 
 ## GitHub 概览
 
-**55**&nbsp;Stars　 **275**&nbsp;PR　 **2**&nbsp;Issues　 **907**&nbsp;Commits&nbsp;(2026)　 估算等级&nbsp;**B+**
+**55**&nbsp;Stars　 **275**&nbsp;PR　 **2**&nbsp;Issues　 **908**&nbsp;Commits&nbsp;(2026)　 估算等级&nbsp;**B+**
 
 ## 最近更新的项目
 
 <p>
   <strong><a href="https://github.com/XiaoSiKe/01PLAYER-website">01PLAYER-website</a></strong> &nbsp; <code>JavaScript</code><br>
-  零一玩家｜01PLAYER 官网。一个以大学生为主要群体、面向全社会开放的 AI 共创社区。零一 AI 学院 · 玩家计划 · 共创广场 · Shadow。让一切，从此刻发生！<br>
+  零一玩家｜01PLAYER 官网。一个以大学生为主要群体、面向全社会开放的 AI 共创社区。零一玩家 Shadow · 玩家计划 · 共创广场。让一切，从此刻发生！<br>
   <sub>★ 2 · 待处理的 Issue 和 PR 1 · 更新于 2026-12-27</sub>
 </p>
 

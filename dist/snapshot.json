@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-27T07:20:26.273Z",
+  "generatedAt": "2026-12-27T07:56:32.551Z",
   "stats": {
     "name": "01-Yang",
     "username": "XiaoSiKe",
     "avatarUrl": "https://avatars.githubusercontent.com/u/293472279?v=4",
     "bio": "「零一玩家」创始人｜04 AI 创业者",
     "totalPRs": 275,
-    "totalCommits": 907,
+    "totalCommits": 908,
     "totalIssues": 2,
     "totalStars": 55,
     "contributedTo": 0,
     "rank": {
       "level": "B+",
-      "percentile": 39.19899182528413,
+      "percentile": 39.19525936275177,
       "score": 60.8
     }
   },
@@ -20,12 +20,12 @@
     {
       "name": "01PLAYER-website",
       "url": "https://github.com/XiaoSiKe/01PLAYER-website",
-      "description": "零一玩家｜01PLAYER 官网。一个以大学生为主要群体、面向全社会开放的 AI 共创社区。零一 AI 学院 · 玩家计划 · 共创广场 · Shadow。让一切，从此刻发生！",
+      "description": "零一玩家｜01PLAYER 官网。一个以大学生为主要群体、面向全社会开放的 AI 共创社区。零一玩家 Shadow · 玩家计划 · 共创广场。让一切，从此刻发生！",
       "language": "JavaScript",
       "stars": 2,
       "forks": 0,
       "issues": 1,
-      "updatedAt": "2026-12-27T04:45:40Z",
+      "updatedAt": "2026-12-27T07:55:43Z",
       "weeklyCommits": [
         0,
         0,

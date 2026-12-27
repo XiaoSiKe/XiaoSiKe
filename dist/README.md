@@ -7,7 +7,7 @@
 ### 2、目前我主要在做些什么？
 
 **「零一玩家智能科技」创始人兼CEO、创办与运营「零一玩家」AI 共创社区；**\
-**开发「零一玩家 Shadow」、金融投资以及运营自媒体。**
+**开发「Shadow」、金融投资以及运营自媒体。**
 
 ### 3、我的初心，「让技术进步成为每个人的机会」！
 
@@ -18,7 +18,7 @@
 <br>
 
 <div align="center">
-  <img src="../assets/github-stats.png" width="100%" alt="GitHub 统计 · 55 Stars · 2026 年 907 次提交 · 275 PR · 2 Issues · 近一年参与的外部仓库 0 · 估算等级 B+">
+  <img src="../assets/github-stats.png" width="100%" alt="GitHub 统计 · 55 Stars · 2026 年 908 次提交 · 275 PR · 2 Issues · 近一年参与的外部仓库 0 · 估算等级 B+">
 </div>
 
 ### Repositories
