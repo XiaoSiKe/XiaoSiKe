@@ -17,9 +17,21 @@
 
 ## GitHub 概览
 
-**55**&nbsp;Stars　 **275**&nbsp;PR　 **2**&nbsp;Issues　 **905**&nbsp;Commits&nbsp;(2026)　 估算等级&nbsp;**B+**
+**55**&nbsp;Stars　 **275**&nbsp;PR　 **2**&nbsp;Issues　 **907**&nbsp;Commits&nbsp;(2026)　 估算等级&nbsp;**B+**
 
 ## 最近更新的项目
+
+<p>
+  <strong><a href="https://github.com/XiaoSiKe/01PLAYER-website">01PLAYER-website</a></strong> &nbsp; <code>JavaScript</code><br>
+  零一玩家｜01PLAYER 官网。一个以大学生为主要群体、面向全社会开放的 AI 共创社区。零一 AI 学院 · 玩家计划 · 共创广场 · Shadow。让一切，从此刻发生！<br>
+  <sub>★ 2 · 待处理的 Issue 和 PR 1 · 更新于 2026-12-27</sub>
+</p>
+
+<p>
+  <strong><a href="https://github.com/XiaoSiKe/01">01</a></strong> &nbsp; <code>HTML</code><br>
+  零一 · Mac 本地语音助手。双拍唤醒，声动光丝，个人资料检索与桌面操作。<br>
+  <sub>★ 0 · MIT · 更新于 2026-12-26</sub>
+</p>
 
 <p>
   <strong><a href="https://github.com/XiaoSiKe/01-tuwen">01-tuwen</a></strong> &nbsp; <code>HTML</code><br>
@@ -55,16 +67,4 @@
   <strong><a href="https://github.com/XiaoSiKe/zero-one-orbit-intro">zero-one-orbit-intro</a></strong> &nbsp; <code>JavaScript</code><br>
   零一·环轨启序｜零一玩家｜01PLAYER · DSH 黑白机械环轨开场动效<br>
   <sub>★ 1 · 更新于 2026-12-15</sub>
-</p>
-
-<p>
-  <strong><a href="https://github.com/XiaoSiKe/01-architecture-atlas">01-architecture-atlas</a></strong> &nbsp; <code>HTML</code><br>
-  零一·建筑图谱｜零一玩家｜01PLAYER · 九座经典建筑的互动三维图谱与入门课程<br>
-  <sub>★ 1 · 更新于 2026-12-15</sub>
-</p>
-
-<p>
-  <strong><a href="https://github.com/XiaoSiKe/lingyi-shiwen">lingyi-shiwen</a></strong> &nbsp; <code>Python</code><br>
-  零一拾文 · 公众号自适应采集引擎｜Skill 直接调用核心源码，初步雏形开发者 Spark<br>
-  <sub>★ 1 · Fork 1 · 更新于 2026-12-15</sub>
 </p>
