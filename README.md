@@ -17,20 +17,26 @@
 
 ## GitHub 概览
 
-**55**&nbsp;Stars　 **275**&nbsp;PR　 **2**&nbsp;Issues　 **908**&nbsp;Commits&nbsp;(2026)　 估算等级&nbsp;**B+**
+**55**&nbsp;Stars　 **275**&nbsp;PR　 **2**&nbsp;Issues　 **910**&nbsp;Commits&nbsp;(2026)　 估算等级&nbsp;**B+**
 
 ## 最近更新的项目
+
+<p>
+  <strong><a href="https://github.com/XiaoSiKe/01-site-motion">01-site-motion</a></strong> &nbsp; <code>Python</code><br>
+  零一场地推演动效｜从建筑、校园和景区的空间特色出发，编排三维展示片的分镜、运镜与分析动效。<br>
+  <sub>★ 0 · 更新于 2026-12-28</sub>
+</p>
+
+<p>
+  <strong><a href="https://github.com/XiaoSiKe/01">01</a></strong> &nbsp; <code>HTML</code><br>
+  零一 · Mac 本地语音助手。说话或双拍唤醒，在同一个应用里查资料、操作桌面、漫游城市、制作悬屏。<br>
+  <sub>★ 0 · MIT · 更新于 2026-12-27</sub>
+</p>
 
 <p>
   <strong><a href="https://github.com/XiaoSiKe/01PLAYER-website">01PLAYER-website</a></strong> &nbsp; <code>JavaScript</code><br>
   零一玩家｜01PLAYER 官网。一个以大学生为主要群体、面向全社会开放的 AI 共创社区。零一玩家 Shadow · 玩家计划 · 共创广场。让一切，从此刻发生！<br>
   <sub>★ 2 · 待处理的 Issue 和 PR 1 · 更新于 2026-12-27</sub>
-</p>
-
-<p>
-  <strong><a href="https://github.com/XiaoSiKe/01">01</a></strong> &nbsp; <code>HTML</code><br>
-  零一 · Mac 本地语音助手。双拍唤醒，声动光丝，个人资料检索与桌面操作。<br>
-  <sub>★ 0 · MIT · 更新于 2026-12-26</sub>
 </p>
 
 <p>
@@ -60,11 +66,5 @@
 <p>
   <strong><a href="https://github.com/XiaoSiKe/01-lingguang-prologue">01-lingguang-prologue</a></strong> &nbsp; <code>Rust</code><br>
   零一·棱光序章｜零一玩家｜01PLAYER · DSH 三角几何开场动效<br>
-  <sub>★ 1 · 更新于 2026-12-15</sub>
-</p>
-
-<p>
-  <strong><a href="https://github.com/XiaoSiKe/zero-one-orbit-intro">zero-one-orbit-intro</a></strong> &nbsp; <code>JavaScript</code><br>
-  零一·环轨启序｜零一玩家｜01PLAYER · DSH 黑白机械环轨开场动效<br>
   <sub>★ 1 · 更新于 2026-12-15</sub>
 </p>
