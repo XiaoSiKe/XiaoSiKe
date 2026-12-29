@@ -17,9 +17,15 @@
 
 ## GitHub 概览
 
-**55**&nbsp;Stars　 **275**&nbsp;PR　 **2**&nbsp;Issues　 **910**&nbsp;Commits&nbsp;(2026)　 估算等级&nbsp;**B+**
+**55**&nbsp;Stars　 **276**&nbsp;PR　 **2**&nbsp;Issues　 **929**&nbsp;Commits&nbsp;(2026)　 估算等级&nbsp;**B+**
 
 ## 最近更新的项目
+
+<p>
+  <strong><a href="https://github.com/XiaoSiKe/01-download">01-download</a></strong> &nbsp; <code>Swift</code><br>
+  零一一键下载 · 在 macOS 与 Windows 悬浮面板中一键下载和更新 Clash Verge、CC Switch、ChatGPT。<br>
+  <sub>★ 0 · 更新于 2026-12-29</sub>
+</p>
 
 <p>
   <strong><a href="https://github.com/XiaoSiKe/01-site-motion">01-site-motion</a></strong> &nbsp; <code>Python</code><br>
@@ -61,10 +67,4 @@
   <strong><a href="https://github.com/XiaoSiKe/01-link">01-link</a></strong> &nbsp; <code>Swift</code><br>
   零一畅联 · 01 Link ｜ 福州大学校园网下的 ChatGPT 和 Codex 连接助手。Mac 上双击检测、一键修复，支持撤销和听写排查。<br>
   <sub>★ 2 · 更新于 2026-12-25</sub>
-</p>
-
-<p>
-  <strong><a href="https://github.com/XiaoSiKe/01-lingguang-prologue">01-lingguang-prologue</a></strong> &nbsp; <code>Rust</code><br>
-  零一·棱光序章｜零一玩家｜01PLAYER · DSH 三角几何开场动效<br>
-  <sub>★ 1 · 更新于 2026-12-15</sub>
 </p>
