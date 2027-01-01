@@ -17,9 +17,15 @@
 
 ## GitHub 概览
 
-**55**&nbsp;Stars　 **278**&nbsp;PR　 **2**&nbsp;Issues　 **943**&nbsp;Commits&nbsp;(2026)　 估算等级&nbsp;**B+**
+**55**&nbsp;Stars　 **278**&nbsp;PR　 **2**&nbsp;Issues　 **4**&nbsp;Commits&nbsp;(2027)　 估算等级&nbsp;**B**
 
 ## 最近更新的项目
+
+<p>
+  <strong><a href="https://github.com/XiaoSiKe/01-mech-studio">01-mech-studio</a></strong> &nbsp; <code>Python</code><br>
+  零一机械工坊 · Blender 三维建模、群光标装配、机械原理推演与答辩汇报。一个技能入口，95 个 Blender 专项和四个交互案例。<br>
+  <sub>★ 0 · 更新于 2027-01-01</sub>
+</p>
 
 <p>
   <strong><a href="https://github.com/XiaoSiKe/01-download">01-download</a></strong> &nbsp; <code>Swift</code><br>
@@ -61,10 +67,4 @@
   <strong><a href="https://github.com/XiaoSiKe/01-wechat-layout">01-wechat-layout</a></strong> &nbsp; <code>Python</code><br>
   零一公众号排版｜零一玩家的公众号写作与长图 Skill。同一篇稿件，十款版式，离线对比，导出高清 PNG 与分段图。<br>
   <sub>★ 1 · GPL-3.0 · 更新于 2026-12-25</sub>
-</p>
-
-<p>
-  <strong><a href="https://github.com/XiaoSiKe/01-link">01-link</a></strong> &nbsp; <code>Swift</code><br>
-  零一畅联 · 01 Link ｜ 福州大学校园网下的 ChatGPT 和 Codex 连接助手。Mac 上双击检测、一键修复，支持撤销和听写排查。<br>
-  <sub>★ 2 · 更新于 2026-12-25</sub>
 </p>

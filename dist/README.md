@@ -18,72 +18,72 @@
 <br>
 
 <div align="center">
-  <img src="../assets/github-stats.png" width="100%" alt="GitHub 统计 · 55 Stars · 2026 年 943 次提交 · 278 PR · 2 Issues · 近一年参与的外部仓库 0 · 估算等级 B+">
+  <img src="../assets/github-stats.png" width="100%" alt="GitHub 统计 · 55 Stars · 2027 年 4 次提交 · 278 PR · 2 Issues · 近一年参与的外部仓库 0 · 估算等级 B">
 </div>
 
 ### Repositories
 
-<a href="https://github.com/XiaoSiKe/01-download">
+<a href="https://github.com/XiaoSiKe/01-mech-studio">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="../assets/repositories/1-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="../assets/repositories/1-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="../assets/repositories/1-dark.svg">
-    <img src="../assets/repositories/1-light.svg" width="100%" alt="01-download · Swift · ★ 0">
+    <img src="../assets/repositories/1-light.svg" width="100%" alt="01-mech-studio · Python · ★ 0">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/01-site-motion">
+<a href="https://github.com/XiaoSiKe/01-download">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="../assets/repositories/2-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="../assets/repositories/2-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="../assets/repositories/2-dark.svg">
-    <img src="../assets/repositories/2-light.svg" width="100%" alt="01-site-motion · Python · ★ 0">
+    <img src="../assets/repositories/2-light.svg" width="100%" alt="01-download · Swift · ★ 0">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/01">
+<a href="https://github.com/XiaoSiKe/01-site-motion">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="../assets/repositories/3-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="../assets/repositories/3-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="../assets/repositories/3-dark.svg">
-    <img src="../assets/repositories/3-light.svg" width="100%" alt="01 · HTML · ★ 0">
+    <img src="../assets/repositories/3-light.svg" width="100%" alt="01-site-motion · Python · ★ 0">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/01PLAYER-website">
+<a href="https://github.com/XiaoSiKe/01">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="../assets/repositories/4-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="../assets/repositories/4-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="../assets/repositories/4-dark.svg">
-    <img src="../assets/repositories/4-light.svg" width="100%" alt="01PLAYER-website · JavaScript · ★ 2">
+    <img src="../assets/repositories/4-light.svg" width="100%" alt="01 · HTML · ★ 0">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/01-tuwen">
+<a href="https://github.com/XiaoSiKe/01PLAYER-website">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="../assets/repositories/5-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="../assets/repositories/5-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="../assets/repositories/5-dark.svg">
-    <img src="../assets/repositories/5-light.svg" width="100%" alt="01-tuwen · HTML · ★ 0">
+    <img src="../assets/repositories/5-light.svg" width="100%" alt="01PLAYER-website · JavaScript · ★ 2">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/01-geo-motion">
+<a href="https://github.com/XiaoSiKe/01-tuwen">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="../assets/repositories/6-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="../assets/repositories/6-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="../assets/repositories/6-dark.svg">
-    <img src="../assets/repositories/6-light.svg" width="100%" alt="01-geo-motion · Python · ★ 3">
+    <img src="../assets/repositories/6-light.svg" width="100%" alt="01-tuwen · HTML · ★ 0">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/01-wechat-layout">
+<a href="https://github.com/XiaoSiKe/01-geo-motion">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="../assets/repositories/7-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="../assets/repositories/7-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="../assets/repositories/7-dark.svg">
-    <img src="../assets/repositories/7-light.svg" width="100%" alt="01-wechat-layout · Python · ★ 1">
+    <img src="../assets/repositories/7-light.svg" width="100%" alt="01-geo-motion · Python · ★ 3">
   </picture>
 </a>
-<a href="https://github.com/XiaoSiKe/01-link">
+<a href="https://github.com/XiaoSiKe/01-wechat-layout">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="../assets/repositories/8-dark-mobile.svg">
     <source media="(max-width: 767px)" srcset="../assets/repositories/8-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="../assets/repositories/8-dark.svg">
-    <img src="../assets/repositories/8-light.svg" width="100%" alt="01-link · Swift · ★ 2">
+    <img src="../assets/repositories/8-light.svg" width="100%" alt="01-wechat-layout · Python · ★ 1">
   </picture>
 </a>
